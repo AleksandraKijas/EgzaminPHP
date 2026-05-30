@@ -1,0 +1,9 @@
+Zap1:SELECT nazwa FROM marki;
+Zap2:SELECT model, rocznik, przebieg, paliwo, cena, zdjecie FROM samochody WHERE id = 10;
+Zap3:SELECT marki.nazwa, samochody.model, samochody.rocznik, samochody.cena, samochody.zdjecie 
+FROM marki JOIN samochody ON marki.id = samochody.marki_id 
+WHERE samochody.wyrozniony = 1
+LIMIT 4;
+Zap4:SELECT samochody.model, samochody.cena, samochody.zdjecie 
+FROM samochody JOIN marki ON marki.id = samochody.marki_id 
+WHERE marki.nazwa = 'Audi';
